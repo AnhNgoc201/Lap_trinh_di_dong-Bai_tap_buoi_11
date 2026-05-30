@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399541121536",
+    "project_id": "phamanhngoc-ltdd-chuong5-3458e",
+    "storage_bucket": "phamanhngoc-ltdd-chuong5-3458e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399541121536:android:1536d74389349508ef1ee5",
+        "android_client_info": {
+          "package_name": "com.example.baitap_buoi11_chuong5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCubuFG22OajcTcrGVuD2B4Cx4QVh_HB_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
